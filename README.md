@@ -15,9 +15,9 @@ SQL and Python analysis of IPL cricket matches (2008-2024), using the IPL Comple
 - Who are the top 10 run scorers? (JOIN of matches and deliveries)
 
 ## Key findings
-- [Write the team with the most wins, from your query2 result]
-- [Write the toss percentage, from your query2 result]
-- [Write the top run scorer, from your query3 result]
+- Mumbai Indians has the most wins in the dataset (144 wins).
+- The toss winner won the match in about 50.8 % of 1090 matches
+- Player V Kohli has the most runs in IPL history (8014 runs).
 
 ## Charts
 ![Matches per season](matches_per_season.png)
